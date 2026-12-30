@@ -354,3 +354,6 @@ model-viewer {
     max-width: 65%; /* Taille encore plus réduite pour l'affiche verticale */
     margin: 0 auto;
 }
+/* --- GALERIE 3D : images entières et en couleur --- */
+.gallery-3d .secondary-image-item { aspect-ratio: 4 / 3; }
+.gallery-3d .secondary-image-item img { object-fit: contain; filter: none; }

@@ -10,11 +10,19 @@ const translations = {
         
         // Page d'accueil
         "home.title": "Noah Chelle",
-        "home.subtitle": "En recherche d'un stage de 4 mois dans le domaine de la XR à partir du 13/04/2027",
-        "home.bio1": "Je m'appelle <span class=\"highlight\">Noah Chelle</span>, j'ai <span class=\"highlight\">21 ans</span> et je viens d'<span class=\"highlight\">Orthez</span>, dans le sud de la France. Je suis actuellement étudiant en <span class=\"highlight\">troisième année</span> de Bachelor Universitaire de Technologie en <span class=\"highlight\">Métiers du Multimédia et de l'Internet (BUT MMI)</span> à l'IUT de Tarbes.",
-        "home.bio2": "Au fil de mes études, j'ai eu l'occasion de découvrir de nombreux domaines liés au <span class=\"highlight\">graphisme</span>, à l'<span class=\"highlight\">audiovisuel</span>, à la <span class=\"highlight\">communication</span> et au <span class=\"highlight\">développement web</span>. Ce que j'apprécie particulièrement dans cette formation, c'est la <span class=\"highlight\">diversité des outils et des compétences</span>.",
-        "home.bio3": "En 2ème année je me suis spécialisé en <span class=\"highlight\">Dispositifs Interactifs et Web</span>. Ce parcours m'a permis de continuer à faire de la création numérique via de nouvelles méthodes. J'ai pu découvrir de nouvelles disciplines comme le <span class=\"highlight\">game design</span>, la <span class=\"highlight\">modélisation 3D</span> ou même la <span class=\"highlight\">réalité virtuelle</span>. Le parcours étant plus axé sur les dispositifs interactifs, il m'a permis de rester créatif en utilisant des outils différents. Je suis quelqu'un de <span class=\"highlight\">curieux</span>, <span class=\"highlight\">rêveur</span> et <span class=\"highlight\">créatif</span>. J'aime donner vie à des projets, qu'ils soient personnels ou collectifs.",
-        "home.bio4": "En dehors de mes études, je pratique le <span class=\"highlight\">volley-ball</span>, un sport qui m'a appris la <span class=\"highlight\">rigueur</span> et l'<span class=\"highlight\">esprit d'équipe</span>. J'aime explorer et découvrir des styles différents, que ce soit à travers la <span class=\"highlight\">musique, les jeux vidéo, les mangas ou le cinéma</span>. J'adore découvrir et me plonger dans des univers entièrement conçus.",
+        "home.subtitle": "En recherche d'un stage de 4 mois en XR, à partir du 13/04/2027",
+        "home.bio1": "Je m'appelle <span class=\"highlight\">Noah Chelle</span>, j'ai <span class=\"highlight\">21 ans</span> et je viens d'<span class=\"highlight\">Orthez</span>, dans le sud de la France. Je suis en <span class=\"highlight\">première année de Master Humanités et Industries Créatives</span>, parcours <span class=\"highlight\">Pratiques Immersives et Interactives</span>, à Cannes, où je me spécialise dans le domaine de la <span class=\"highlight\">XR</span> et des <span class=\"highlight\">installations immersives</span>.",
+        "home.bio2": "Avant le Master, j'ai suivi un <span class=\"highlight\">BUT Métiers du Multimédia et de l&#39;Internet</span> à Tarbes, spécialisé en <span class=\"highlight\">Dispositifs Interactifs et Web</span>. Cette formation pluridisciplinaire, complétée par mon Master actuel, me permet de maîtriser un large éventail de compétences et de suivre une <span class=\"highlight\">chaîne de production</span> dans sa globalité.",
+"home.bio3": "J'ai eu l'occasion d'effectuer différents <span class=\"highlight\">stages</span> et <span class=\"highlight\">projets</span> qui m'ont permis de me professionnaliser. J'ai travaillé 15 semaines à l'<span class=\"highlight\">UTTOP</span> sur l'<span class=\"highlight\">UX/UI</span> d'une plateforme de création d'escape game pour la médiation scientifique. J'ai aussi effectué un stage de 8 semaines chez <span class=\"highlight\">Pyrénées Presse</span> où j'ai produit des visuels, tourné et monté des interviews, et participé à l'organisation d'un événement (<span class=\"highlight\">Trophées E-PY 2025</span>). J'ai enfin mené des projets professionnalisants, notamment un <span class=\"highlight\">jeu d'énigmes en VR</span> sur Unity ou l'écriture et la mise en place d'une <span class=\"highlight\">microfiction en AR</span> (projet en cours).",
+        "home.skill1Title": "XR et moteurs de jeu",
+        "home.skill1": "Réalité virtuelle (VR) et augmentée (AR) · Développement interactif · Prototypage sur moteur de jeu · Modélisation 3D et intégration d’assets",
+        "home.skill2Title": "Design d’expérience",
+        "home.skill2": "UX/UI design et maquettage · Game design · Level design · Narratologie · Narration transmedia et microfiction · Écriture de scénario",
+        "home.skill3Title": "Création visuelle",
+        "home.skill3": "Graphisme · Motion design · Capture vidéo · Montage vidéo",
+        "home.skill4Title": "Développement web",
+        "home.skill4": "Intégration web · Front-end · Back-end · Analyse de données",
+        "home.bio4": "Je suis quelqu'un de <span class=\"highlight\">curieux</span> et <span class=\"highlight\">créatif</span>, et j'aime donner vie à des projets, seul ou en équipe. J'ai eu l'occasion d'explorer différents domaines du numérique, et je souhaite aujourd'hui me spécialiser davantage dans la <span class=\"highlight\">XR</span>. En dehors des écrans, je joue au <span class=\"highlight\">volley-ball</span> depuis 5 ans, un sport qui m'a appris la rigueur et l'esprit d'équipe. J'aime aussi la musique, les jeux vidéo, les mangas et le cinéma.",
         "home.seeProjects": "Voir mes projets",
         
         // Page projets
@@ -71,13 +79,13 @@ const translations = {
         "skills.baccalaureate": "Baccalauréat Général",
         "skills.baccalaureateDesc": "Spécialités Mathématiques, Anglais Monde Contemporain et Numérique Sciences Informatiques",
         "skills.but": "BUT Métiers du Multimédia et de l'Internet",
-        "skills.butDesc": "Parcours Dispositif Intéractif et Web",
+        "skills.butDesc": "Parcours Dispositif Interactif et Web",
         "skills.creasign": "Stage chez Créasign",
         "skills.creasignDesc": "Fabricants d’enseignes, adhésifs, textile, imprimerie et objets publicitaires - Stage de 4 semaines - Tâches diverses (floquage, pose autocollants…) - Graphisme pour les clients",
         "skills.pyrenees": "Stage chez Pyrénées Presse",
         "skills.pyreneesDesc": "Presse régionale - Stage de 8 semaines - Création de visuels images et vidéos pour les réseaux sociaux et les médias",
         "skills.uttop": "Stage à l'UTTOP - Escape the Classroom",
-        "skills.uttopDesc": "L'UTTOP développe une plateforme appelée EtC (Escape the Classroom), en cours de finalisation. Cette plateforme permet de créer des scénarios ludique pour différentes raisons pédagogiques comme la médiation scientifique ou la sensibilisation environnemental pour le Parc des Pyrénées. Mon rôle est de rendre plus accessible cette plateforme est de faciliter son utilisation. Cela prend en compte une refonte de l'interface, le design du portail de l'application et intégrer une assistance (page assistance et assistance intégrée). Ces design sont réalisés sous forme de maquette à l'aide de Figma.",
+        "skills.uttopDesc": "L'UTTOP développe une plateforme appelée EtC (Escape the Classroom), en cours de finalisation. Cette plateforme permet de créer des scénarios ludiques pour différentes raisons pédagogiques comme la médiation scientifique ou la sensibilisation environnementale pour le Parc des Pyrénées. Mon rôle est de rendre plus accessible cette plateforme et de faciliter son utilisation. Cela prend en compte une refonte de l'interface, le design du portail de l'application et intégrer une assistance (page assistance et assistance intégrée). Ces designs sont réalisés sous forme de maquette à l'aide de Figma.",
 
         // Page contact
         "contact.title": "Contactez-moi",
@@ -110,13 +118,13 @@ const translations = {
         
         // Projet Banana Run
         "banana.description_1": "Banana Run est un jeu de société créé dans le cadre d'un projet universitaire. En équipe de 3 personnes, nous avons conçu un jeu de plateau complet ainsi que son univers centré sur des singes collectionneurs de bananes. Le jeu combine stratégie, chance et interaction entre les joueurs avec des mécaniques de collection, d'échange et de sabotage.",
-        "banana.description_2": "Dans ce projet mon rôle a notamment été d'établir la conception des règles du jeu et de son univers. J'ai ensuite participé à la conception graphique et matérielle du jeu. Nous avons ensuite réalisée plusieurs tests afin d'équilibrer le jeu.",
+        "banana.description_2": "Dans ce projet mon rôle a notamment été d'établir la conception des règles du jeu et de son univers. J'ai ensuite participé à la conception graphique et matérielle du jeu. Nous avons ensuite réalisé plusieurs tests afin d'équilibrer le jeu.",
         "banana.description2": "Incarnez un ouistiti recruté par le Chef Gorille et ramenez lui un maximum de bananes disséminées dans la jungle!",
 
         // Projet Mario Kart
         "mariokart.description_1": "Le but de ce projet de groupe était de créer un teaser de jeu vidéo en utilisant la motion capture. Inspiré par les publicités iPod de 2005, le projet devait mettre en scène des personnages en silhouettes noires avec des éléments clés mis en valeur par des couleurs vives. De plus la musique de fond devait être un assemblage de plusieurs musiques à partir d'une bibliothèque qui nous a été transmise.",
-        "mariokart.description_2": "Dans ce projet, mon rôle a été de paramétrer et enregistrer les mouvement de motion capture à l'aide de Rokoko Studio et de réaliser la musique de fond.",
-        "mariokart.description_3": "Une fois que les scènes ont été correctement intégrées et assemblées sur Blender, je me suis occupé du motion design sur After Effect et de l'assemblage de la vidéo finale.",
+        "mariokart.description_2": "Dans ce projet, mon rôle a été de paramétrer et enregistrer les mouvements de motion capture à l'aide de Rokoko Studio et de réaliser la musique de fond.",
+        "mariokart.description_3": "Une fois que les scènes ont été correctement intégrées et assemblées sur Blender, je me suis occupé du motion design sur After Effects et de l'assemblage de la vidéo finale.",
         
         // Projet Proton Neutron
         "proton.description_1": "Conception d'un jeu vidéo type Zelda-Like. L'exercice était de concevoir un jeu vidéo sur le thème \"10+\" et en respectant quelques contraintes. Le jeu devait être en pixel art et intégrer une mécanique pour que le joueur puisse poser des messages et qu'ils soient stockés dans une base de données (de la même manière que dans Dark Souls).",
@@ -141,9 +149,9 @@ const translations = {
         "goblin.description_3": "Le dashboard se mettant à jour en temps réel, les joueurs pouvaient voir directement après leur partie leurs statistiques ainsi que leur classement.",
 
         // Projet La Maison de l'Horloger
-        "horloger.description_1": "Expérience immersive en Réalité Virtuelle réalisée avec un Méta Oculus Quest 2 en deux semaines sur la thématique des 'Espaces Impossibles'. Incarnez un Horloger gardien de l'espace et du temps vivant seul dans sa maison. Les engrenages de la Grande Horloge ayant disparus, l'équilibre est rompu ce qui créé des distorsions de l'espace et du temps.",
-        "horloger.description_2": "Dans ce projet réalisé à deux, notre approche a été de jouer avec ses déformations spatiales et temporelles afin de créer différentes énigmes. Je me suis chargé de la conception du Game Design et du Level Design et de l'intégration des mécaniques de jeu sur Unity.",
-        "horloger.description_3": "Nous avons aussi conçu un Game Design Document expliquant toutes nos intentions.                             Nous avons aussi conçu un Game Design Document expliquant toutes nos intentions. Lors de ce projet je me suis aussi initié aux effets visuels en m'occupant de la partie VFX.",
+        "horloger.description_1": "Expérience immersive en Réalité Virtuelle réalisée avec un Meta Quest 2 en deux semaines sur la thématique des 'Espaces Impossibles'. Incarnez un Horloger gardien de l'espace et du temps vivant seul dans sa maison. Les engrenages de la Grande Horloge ayant disparu, l'équilibre est rompu ce qui crée des distorsions de l'espace et du temps.",
+        "horloger.description_2": "Dans ce projet réalisé à deux, notre approche a été de jouer avec ces déformations spatiales et temporelles afin de créer différentes énigmes. Je me suis chargé de la conception du Game Design et du Level Design et de l'intégration des mécaniques de jeu sur Unity.",
+        "horloger.description_3": "Nous avons aussi conçu un Game Design Document expliquant toutes nos intentions. Lors de ce projet je me suis aussi initié aux effets visuels en m'occupant de la partie VFX.",
 
 
         // Projet Solaryth : Kanoko
@@ -168,11 +176,19 @@ const translations = {
         
         // Home page
         "home.title": "Noah Chelle",
-        "home.subtitle": "Seeking a 4-month XR internship starting April 13, 2027   ",
-        "home.bio1": "My name is <span class=\"highlight\">Noah Chelle</span>, I'm <span class=\"highlight\">21 years old</span> and I come from <span class=\"highlight\">Orthez</span>, in the south of France. I am currently a <span class=\"highlight\">third-year student</span> in a University Bachelor of Technology in <span class=\"highlight\">Multimedia and Internet Professions (BUT MMI)</span> at the IUT of Tarbes.",
-        "home.bio2": "Throughout my studies, I've had the opportunity to discover many fields related to <span class=\"highlight\">graphic design</span>, <span class=\"highlight\">audiovisual</span>, <span class=\"highlight\">communication</span> and <span class=\"highlight\">web development</span>. What I particularly appreciate about this program is the <span class=\"highlight\">diversity of tools and skills</span>.",
-        "home.bio3": "In my 2nd year, I specialized in <span class=\"highlight\">Interactive Devices and Web</span>. This path allowed me to continue digital creation through new methods. I discovered new disciplines like <span class=\"highlight\">game design</span>, <span class=\"highlight\">3D modeling</span>, and even <span class=\"highlight\">virtual reality</span>. The program being more focused on interactive devices, it allowed me to stay creative by using different tools. I'm a <span class=\"highlight\">curious</span>, <span class=\"highlight\">dreamy</span> and <span class=\"highlight\">creative</span> person. I enjoy bringing projects to life, whether personal or collective.",
-        "home.bio4": "Outside of my studies, I play <span class=\"highlight\">volleyball</span>, a sport that taught me <span class=\"highlight\">discipline</span> and <span class=\"highlight\">teamwork</span>. I love exploring and discovering different styles, whether through <span class=\"highlight\">music, video games, manga, or cinema</span>. I enjoy immersing myself in fully crafted universes.",
+        "home.subtitle": "Looking for a 4-month XR internship, starting April 13, 2027",
+        "home.bio1": "My name is <span class=\"highlight\">Noah Chelle</span>, I am <span class=\"highlight\">21</span> and I come from <span class=\"highlight\">Orthez</span>, in the south of France. I am in the <span class=\"highlight\">first year of a Master’s in Humanities and Creative Industries</span>, specialising in <span class=\"highlight\">Immersive and Interactive Practices</span>, in Cannes, where I focus on <span class=\"highlight\">XR</span> and <span class=\"highlight\">immersive installations</span>.",
+        "home.bio2": "Before the Master’s, I completed a <span class=\"highlight\">BUT in Multimedia and Internet Professions</span> in Tarbes, specialising in <span class=\"highlight\">Interactive Devices and Web</span>. This multidisciplinary programme, together with my current Master’s, gives me command of a wide range of skills and lets me follow a <span class=\"highlight\">production pipeline</span> from start to finish.",
+        "home.bio3": "I have had the opportunity to complete several <span class=\"highlight\">internships</span> and <span class=\"highlight\">projects</span> that helped me become more professional. I spent 15 weeks at <span class=\"highlight\">UTTOP</span> working on the <span class=\"highlight\">UX/UI</span> of an educational escape game creation platform for science outreach. I also completed an 8-week internship at <span class=\"highlight\">Pyrénées Presse</span> where I produced visuals, shot and edited interviews, and helped organize an event (<span class=\"highlight\">Trophées E-PY 2025</span>). I also worked on career-oriented projects, including a <span class=\"highlight\">VR puzzle game</span> in Unity and writing and setting up an <span class=\"highlight\">AR microfiction</span> (ongoing project).",
+        "home.skill1Title": "XR and game engines",
+        "home.skill1": "Virtual reality (VR) and augmented reality (AR) · Interactive development · Game engine prototyping · 3D modelling and asset integration",
+        "home.skill2Title": "Experience design",
+        "home.skill2": "UX/UI design and prototyping · Game design · Level design · Narratology · Transmedia storytelling and microfiction · Scriptwriting",
+        "home.skill3Title": "Visual creation",
+        "home.skill3": "Graphic design · Motion design · Video shooting · Video editing",
+        "home.skill4Title": "Web development",
+        "home.skill4": "Web integration · Front-end · Back-end · Data analysis",
+        "home.bio4": "I am <span class=\"highlight\">curious</span> and <span class=\"highlight\">creative</span>, and I love bringing projects to life, on my own or as part of a team. I have had the opportunity to explore various digital fields, and today I want to specialise further in <span class=\"highlight\">XR</span>. Away from screens, I have been playing <span class=\"highlight\">volleyball</span> for 5 years, a sport that has taught me discipline and team spirit. I also enjoy music, video games, manga and cinema.",
         "home.seeProjects": "See my projects",
         
         // Projects page
@@ -215,6 +231,11 @@ const translations = {
         "skills.gameDesign": "Game/Narrative Design",
         "skills.vr": "Virtual Reality",
         "skills.javascript": "JavaScript",
+        "skills.python": "Python",
+        "skills.htmlcss": "HTML/CSS",
+        "skills.php": "PHP",
+        "skills.json": "JSON",
+        "skills.cpp": "C++",
         "skills.photoshop": "Photoshop",
         "skills.illustrator": "Illustrator",
         "skills.premiere": "Premiere Pro",
@@ -229,7 +250,7 @@ const translations = {
         "skills.creasignDesc": "Signage, adhesives, textiles, printing and promotional items manufacturer - 4-week internship - Various tasks (flocking, sticker application...) - Graphic design for clients",
         "skills.pyrenees": "Internship at Pyrénées Presse",
         "skills.pyreneesDesc": "Regional press - 8-week internship - Creation of visuals (images and videos) for social media and media",
-        "skills.uttop": "Internship at UTTOP - Escapte the Classroom",
+        "skills.uttop": "Internship at UTTOP - Escape the Classroom",
         "skills.uttopDesc": "The UTTOP is developing a platform called EtC (Escape the Classroom), which is currently in its final stages. This platform allows for the creation of gamified scenarios for various educational purposes, such as scientific outreach or environmental awareness for the Pyrenees National Park. My role is to make this platform more accessible and user-friendly. This includes a complete interface overhaul, designing the application’s portal, and integrating support features (both a dedicated help page and in-app assistance). These designs are being developed as mockups using Figma.",
 
         // Contact page
@@ -273,7 +294,7 @@ const translations = {
         
         // Projet Proton Neutron
         "proton.description_1": "Design of a Zelda-like video game. The exercise was to design a video game on the theme \"10+\" while respecting several constraints. The game had to be in pixel art and integrate a mechanic allowing players to leave messages stored in a database (similar to Dark Souls).",
-        "proton.description_2": "This pair project allowed me to be involved in all sectors of video game creation. Initially in terms of design game design, narrative design, and level design.",
+        "proton.description_2": "This pair project allowed me to be involved in all sectors of video game creation. Initially in terms of game design, narrative design, and level design.",
         "proton.description_3": "But also regarding all the pixel art, game development, database management, and graphic assets. This exercise gave me experience in creating a video game from A to Z.",
         
         // Projet Pokémon (Fantômaki)
@@ -294,7 +315,7 @@ const translations = {
         "goblin.description_3": "As the dashboard updated in real-time, players could see their statistics and rankings immediately after their session.",
 
         // Projet La Maison de l'Horloger
-        "horloger.description_1": "Immersive Virtual Reality experience (Oculus Quest 2) based on the theme of 'Impossible Spaces'. Play as a watchmaker in a house where time and space distort. The gears of the Great Clock have disappeared, breaking the balance and creating space-time distortions.",
+        "horloger.description_1": "Immersive Virtual Reality experience (Meta Quest 2) based on the theme of 'Impossible Spaces'. Play as a watchmaker in a house where time and space distort. The gears of the Great Clock have disappeared, breaking the balance and creating space-time distortions.",
         "horloger.description_2": "In this duo project, our approach was to play with these distortions to create various puzzles. I handled Game/Level Design and Unity integration.",
         "horloger.description_3": "We also designed a Game Design Document explaining our intentions. I was also responsible for the entire VFX dimension of the game.",
 

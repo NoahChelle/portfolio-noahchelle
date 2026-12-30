@@ -138,3 +138,261 @@
         width: 100%;
     }
 }
+/* ===== Accueil : sections plein écran ===== */
+.home .container { padding-top: 0; }
+
+.home .content-row {
+    min-height: 100vh;
+    margin-bottom: 0;
+    padding: 7rem 0 3rem;
+    align-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.home .title-block { margin-bottom: 0; }
+.home .title-block h1 { font-size: clamp(3.5rem, 10vw, 11rem); }
+.home .text-block { text-align: left; max-width: 65ch; }
+
+.home .avatar {
+    height: min(48vh, 460px);
+    max-width: 360px;
+    box-shadow: 16px 16px 0 var(--accent);
+    margin-right: 16px;
+}
+
+/* Outils */
+.tool-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tool-grid li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.9rem 0.25rem;
+    background: #f4f4f4; /* fond clair : le logo Unity est noir */
+    color: #111;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tool-grid li:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 4px 4px 0 var(--accent);
+}
+
+/* Compétences */
+.skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0 0;
+}
+
+.skills div { border-top: 3px solid var(--accent); padding-top: 0.75rem; }
+.skills dt { color: var(--text-main); font-weight: 700; margin-bottom: 0.25rem; }
+.skills dd { margin: 0; font-size: 0.95rem; }
+
+/* Bouton */
+.home .cta-block { border: none; margin: 0; padding: 0; justify-content: center; }
+
+.home .projects-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.4rem 2.2rem;
+    background: var(--accent);
+    color: var(--bg-color);
+    border: 2px solid var(--accent);
+    border-radius: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 8px 8px 0 var(--text-main);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.home .projects-btn:hover,
+.home .projects-btn:focus-visible {
+    transform: translate(8px, 8px);
+    box-shadow: 0 0 0 var(--text-main);
+    background: var(--accent);
+    color: var(--bg-color);
+}
+
+.home .projects-btn svg { transition: transform 0.2s; }
+.home .projects-btn:hover svg { transform: translateX(6px); }
+
+/* Points de suivi */
+.home nav.dots {
+    position: fixed;
+    top: 50%;
+    right: 1.25rem;
+    left: auto;
+    bottom: auto;
+    width: auto;
+    padding: 0;
+    background: none;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    z-index: 50;
+}
+
+.dots a {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    display: grid;
+    place-items: center;
+}
+
+.dots a::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #888;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.dots a.active::before {
+    background: var(--accent);
+    transform: scale(1.5);
+}
+
+.dots span {
+    display: none;
+}
+
+/* Défilement aimanté, seulement sur grand écran */
+@media (min-width: 769px) and (min-height: 700px) {
+    html:has(body.home) { scroll-snap-type: y mandatory; }
+    .home .content-row { scroll-snap-align: start; }
+    .home .site-footer { scroll-snap-align: end; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html:has(body.home) { scroll-behavior: smooth; }
+}
+
+@media (max-width: 768px) {
+    .home .content-row { min-height: auto; padding: 5rem 0 2rem; }
+    .skills { grid-template-columns: 1fr; }
+    .home nav.dots { display: none; }
+}
+
+/* Première section : tout tient sur un écran */
+.home #presentation { row-gap: 1rem; padding: 5rem 0 1rem; }
+.home #presentation .slogan { margin-bottom: 0; }
+.home #presentation .title-block h1 { font-size: clamp(3.5rem, min(9vw, 16vh), 10rem); }
+.home #presentation .avatar { height: min(40vh, 440px); }
+
+/* Compétences : liste */
+.home .skills {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 1.5rem;
+    border-top: 2px solid var(--accent);
+}
+
+.home .skills div {
+    display: grid;
+    grid-template-columns: 15rem 1fr;
+    gap: 1.5rem;
+    align-items: baseline;
+    padding: 1rem 0;
+    border-top: none;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.home .skills dt {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 0.95rem;
+}
+
+.home .skills dd { font-size: 0.95rem; line-height: 1.5; }
+
+@media (max-width: 768px) {
+    .home .skills div { grid-template-columns: 1fr; gap: 0.25rem; }
+}
+
+/* Outils : colonnes qui défilent */
+.home .tool-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+}
+
+.home .tool-grid li {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.home .tool-grid li:hover { transform: scale(1.12); box-shadow: none; color: var(--accent); }
+.home .tool-grid img { width: 68px; height: 68px; }
+
+/* Logos sombres passés en blanc ou éclaircis pour le fond noir */
+.home .tool-grid img.logo-mono { filter: brightness(0) invert(1); }
+.home .tool-grid img.logo-light { filter: brightness(1.8); }
+
+.home .tool-grid.is-scrolling {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    height: min(68vh, 540px);
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+    mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+}
+
+.tool-column { flex: 1; min-width: 0; }
+
+.tool-column ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    animation: tool-scroll 22s linear infinite;
+}
+
+.tool-column:nth-child(2) ul { animation-direction: reverse; animation-duration: 28s; }
+.home .tool-column li { padding-bottom: 2.75rem; }
+.tool-grid.is-scrolling:hover ul { animation-play-state: paused; }
+
+@keyframes tool-scroll {
+    to { transform: translateY(-50%); }
+}
+
+.home .tool-grid li.tool-column { display: block; }
+.home .tool-grid li.tool-column:hover { transform: none; }
+
+/* Photo de profil : affichée en entier, sans recadrage */
+.home #presentation .avatar {
+    width: auto;
+    height: auto;
+    max-width: min(360px, 100%);
+    max-height: min(48vh, 460px);
+    align-self: flex-start;
+}

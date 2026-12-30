@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie Créations - Portfolio Noah Chelle</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="../index.html" class="nav-link" data-translate="nav.home">Accueil</a></li>
+            <li><a href="../projects.html" class="nav-link" data-translate="nav.projects">Projets</a></li>
+            <li><a href="../skills.html" class="nav-link" data-translate="nav.skills">Compétences & Expériences</a></li>
+            <li><a href="../contact.html" class="nav-link" data-translate="nav.contact">Contact</a></li>
+            <li><button id="lang-toggle" class="lang-btn">EN</button></li>
+            <li><a href="docs/CV_Noah_Chelle_FR.pdf" class="cv-btn" data-translate="nav.downloadCV" download>Télécharger CV</a></li>        </ul>
+    </nav><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie 3D - Portfolio Noah Chelle</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container project-detail gallery-3d">
+        <header class="detail-header">
+            <h1 class="detail-title" data-translate="projects.gallery3d">Modélisation 3D</h1>
+        </header>
+
+        <div class="secondary-images" id="gallery-3d"></div>
+
+        <div class="detail-actions">
+            <a href="../projects.html" class="btn-demo" data-translate="projects.back">← Retour aux projets</a>
+        </div>
+    </div>
+
+    <div class="project-lightbox" id="project-lightbox">
+        <div class="project-lightbox-content">
+            <button class="project-lightbox-close" id="project-lightbox-close" aria-label="Fermer">&times;</button>
+            <img id="project-lightbox-img" src="" alt="Modèle 3D en grand">
+        </div>
+    </div>
+
+    <script>
+        // Mets ici les noms de tes fichiers (dossier images/galerie3d/)
+        const images = [
+            "01_Potion.png",
+            "BowlSwing",
+            "ps2.png",
+            "tonneau.png",
+            "maison.png",
+            "06.png"
+        ];
+
+        const gallery = document.getElementById("gallery-3d");
+        images.forEach((name, i) => {
+            const item = document.createElement("div");
+            item.className = "secondary-image-item";
+            const img = document.createElement("img");
+            img.alt = "Modèle 3D " + (i + 1);
+            img.onerror = () => item.remove(); // image introuvable : case masquée
+            img.src = "../images/galerie3d/" + name;
+            item.appendChild(img);
+            gallery.appendChild(item);
+        });
+    </script>
+    <script src="../js/translations.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/projects.js"></script>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Noah Chelle - <span data-translate="footer.legal">Portfolio personnel. Tous droits réservés.</span></p>
+        </div>
+    </footer>
+</body>
+</html>
+
+  
